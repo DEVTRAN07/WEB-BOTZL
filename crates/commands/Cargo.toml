@@ -1,0 +1,11 @@
+[package]
+name = "commands"
+version = "0.1.0"
+edition = "2021"
+description = "Phần tối thiểu của commands JOHNTRAN-RS cho rent-web standalone: logic thuê + registry menu"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+config = { path = "../config" }
+store = { path = "../store" }

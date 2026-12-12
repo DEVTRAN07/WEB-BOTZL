@@ -1,0 +1,8 @@
+/target
+config.toml
+.env
+account.json
+cookie.json
+data/
+*.log
+.DS_Store

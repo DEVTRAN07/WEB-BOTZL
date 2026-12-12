@@ -1,0 +1,29 @@
+# Sao chép thành config.toml rồi sửa các giá trị thật.
+# Không commit config.toml, .env, account.json, cookie.json hoặc data/.
+
+# UID Zalo của admin được vào /admin và terminal web.
+admin_bot = ["THAY_BANG_UID_ADMIN"]
+
+[panel]
+# Token panel bot chính nếu panel bật token; để trống nếu không dùng.
+token = ""
+
+[rent]
+# Giá thuê (VNĐ). 0 = chưa đặt giá.
+price_1d = 0
+price_7d = 0
+price_30d = 0
+
+# URL public của website sau khi trỏ miền, ví dụ https://thue.example.com
+website_url = ""
+website_port = 8080
+
+# Panel bot chính để lấy dữ liệu live. Chạy cùng máy với bot thì giữ localhost.
+panel_upstream_url = "http://localhost:8000"
+
+# Thư mục checkout bot trên máy host website (terminal web dùng).
+# Để trống = thư mục hiện tại khi chạy rent-web.
+bot_dir = ""
+bot_bin = ""
+bot_log = ""
+terminal_timeout_secs = 600
